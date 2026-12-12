@@ -1,0 +1,7 @@
+comedy
+html5
+medieval
+point-and-click
+browser-game
+html5-canvas
+javascript
