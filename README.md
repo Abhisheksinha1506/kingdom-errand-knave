@@ -8,6 +8,9 @@ Comic medieval errands: fetch odd items in five places, choose your manners and 
 
 **Play it:** https://kingdom-errand-knave.vercel.app
 
+
+![kingdom-errand-knave Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Four sequential errand quests** — a fetch-and-deliver loop that sends you between the Gilded Boar tavern, Market Square, Anvil & Sons Forge, the Whisperwood Edge, and the Castle Gate.
